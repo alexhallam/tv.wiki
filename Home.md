@@ -10,5 +10,6 @@ Release TODO
 3. Release. Push and merge a "prep" commit before commiting
 4. Add a tag locally that matches the version number. Push the tag to main. (This triggers GHA) `git tag 0.0.0` and `git push origin 0.0.0`
 5. Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page.
+6. Update the homebrew tap. Get the sha of the apple darwin build and change the version numbers.
 
 Release notation `<major>.<minor>.<patch>`
