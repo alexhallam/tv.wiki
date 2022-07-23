@@ -4,7 +4,7 @@ Release TODO
 `tv` is getting closer to being the finished product that was envisioned from the start. I assume that when `tv` is "complete" releases/patches will become less frequent. This page is to be a reminder of tasks I need to do when new versions are pushed. I am making this now while the steps are fresh in my mind. 
 
 1. Documentation checklist
-   - [ ] has the version been bumped in the `help` section
+   - [ ] has the version been bumped in the `help` section of the README
    - [ ] say what has changed in `changelog.md`
 2. Bump the version in `Config.toml`
 3. Release. Push and merge a "prep" commit before commiting
