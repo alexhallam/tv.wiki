@@ -17,6 +17,7 @@ Release TODO
 * `sha256sum 1.4.6.tar.gz`
 9. Update [homebrew-core](https://github.com/Homebrew/homebrew-core). 
 * Update **personal** homebrew fork [here](https://github.com/alexhallam/homebrew-core). Click on `fetch upstream`
+* try command suggested [here](https://github.com/Homebrew/homebrew-core/pull/106452#pullrequestreview-1052441127) `brew bump-formula-pr --version=1.4.6 tidy-viewer`
 * Get `sha256sum` of file downloaded from `https://github.com/alexhallam/tv/archive/refs/tags/<version>.tar.gz`
 * Update the hash and the version number of the url. Push to personal homebrew then open a PR to the main homebrew. 
 * Make sure that the branch is named `tidy-viewer-<version>` i.e `tidy-viewer-1.4.6`
