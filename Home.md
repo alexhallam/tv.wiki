@@ -13,9 +13,13 @@ Release TODO
 6. Add Debian Release: Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page.
 7. Add RPM Release: Use `alien --verbose --to-rpm ./target/debian/tidy-viewer_<VERSION_NUMBER>_amd64.deb` to make an `RPM` package. The `.rpm` will be in `tv/*.rpm`
 8. Update the [homebrew](https://github.com/alexhallam/homebrew-tidy-viewer/blob/main/tidy-viewer.rb) tap. Get the `sha256sum` of the apple darwin build and change the version numbers. 
-* `wget https://github.com/alexhallam/tv/releases/download/<version>/tidy-viewer--x86_64-apple-darwin.tar.gz`
-* `sha256sum tidy-viewer--x86_64-apple-darwin.tar.gz`
-9. Update homebrew-core(https://github.com/Homebrew/homebrew-core/pull/101319). Update personal homebrew fork. Get `sha256sum` of file downloaded from `https://github.com/alexhallam/tv/archive/refs/tags/<version>.tar.gz` (replace version number). Update the hash and the version number of the url. Push to personal homebrew then open a PR to the main homebrew. Make sure that the branch is named `tidy-viewer-<version>` i.e `tidy-viewer-1.4.6`
+* `wget wget https://github.com/alexhallam/tv/archive/refs/tags/<version>.tar.gz`
+* `sha256sum 1.4.6.tar.gz`
+9. Update [homebrew-core](https://github.com/Homebrew/homebrew-core). 
+* Update **personal** homebrew fork [here](https://github.com/alexhallam/homebrew-core). Click on `fetch upstream`
+* Get `sha256sum` of file downloaded from `https://github.com/alexhallam/tv/archive/refs/tags/<version>.tar.gz`
+* Update the hash and the version number of the url. Push to personal homebrew then open a PR to the main homebrew. 
+* Make sure that the branch is named `tidy-viewer-<version>` i.e `tidy-viewer-1.4.6`
 
 
 Release notation `<major>.<minor>.<patch>`
