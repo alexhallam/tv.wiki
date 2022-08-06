@@ -12,6 +12,7 @@ Release TODO
 5. Publish `cargo publish`
 6. Add Debian Release: Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page.
 7. Add RPM Release: Use `alien --verbose --to-rpm ./target/debian/tidy-viewer_<VERSION_NUMBER>_amd64.deb` to make an `RPM` package. The `.rpm` will be in `tv/*.rpm`
+8. `brew bump-formula-pr --version=<version_number> tidy-viewer`
 8. Update the [homebrew](https://github.com/alexhallam/homebrew-tidy-viewer/blob/main/tidy-viewer.rb) tap. Get the `sha256sum` of the apple darwin build and change the version numbers. 
 * `wget wget https://github.com/alexhallam/tv/archive/refs/tags/<version>.tar.gz`
 * `sha256sum 1.4.6.tar.gz`
