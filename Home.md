@@ -7,7 +7,7 @@ Release TODO
    - [ ] has the version been bumped in the `help` section of the README
    - [ ] say what has changed in `changelog.md`
 2. Bump the version in `Config.toml`
-3. Release. Push and merge a "prep" commit before commiting
+3. Release. **Push** and **merge** a "prep" commit before commiting
 4. `git checkout main`. `git pull`. Add a tag locally that matches the version number. Push the tag to main. (This triggers GHA) `git tag 0.0.0` and `git push origin 0.0.0`
 5. Publish `cargo publish`
 6. Add Debian Release: Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page.
