@@ -10,7 +10,7 @@ Release TODO
 3. Release. **Push** and **merge** a "prep" commit before commiting
 4. `git checkout main`. `git pull`. Add a tag locally that matches the version number. Push the tag to main. (This triggers GHA) `git tag 0.0.0` and `git push origin 0.0.0`
 5. Publish `cargo publish`
-6. Add Debian Release: Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page.
+6. Add Debian Release: Use `cargo deb` to build a debian binary (maybe add this to GHA in the future). Upload to releases page. Can install with `cargo install cargo-deb`
 7. Add RPM Release: Use `alien --verbose --to-rpm ./target/debian/tidy-viewer_<VERSION_NUMBER>_amd64.deb` to make an `RPM` package. The `.rpm` will be in `tv/*.rpm`
 8. `brew bump-formula-pr --version=<version_number> tidy-viewer`
 8. Update the [homebrew](https://github.com/alexhallam/homebrew-tidy-viewer/blob/main/tidy-viewer.rb) tap. Get the `sha256sum` of the apple darwin build and change the version numbers. 
